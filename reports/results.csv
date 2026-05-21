@@ -1,0 +1,4 @@
+symbol,company,current_price,pattern,rsi,trend,volume_ratio,entry,stop_loss,target,target_2,risk_reward,position_size,score,rating,status
+1030.SR,Saudi Investment Bank,13.4,Shooting Star,50.94,Improving,1.85,13.4,13.17,13.42,13.61,0.09,4255,47,Rejected,Rejected
+1010.SR,Riyad Bank,20.84,"Morning Star, Shooting Star",38.37,Weak,1.06,20.84,20.47,20.88,21.09,0.11,2672,45,Rejected,Rejected
+1020.SR,Bank AlJazira,11.55,None,41.95,Weak,0.97,11.55,11.37,11.61,11.73,0.33,5422,31,Rejected,Rejected
